@@ -1,4 +1,4 @@
-# Page 1 - Run The Tcp Server 
+# Run The Tcp Server 
 
 ## About The Tcp server and BloomFilter
 In this page you will run our TCP server that also is running the Bloom Filter. 
