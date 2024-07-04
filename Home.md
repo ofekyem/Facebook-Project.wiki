@@ -14,7 +14,7 @@ Here you will see our whole project finished, and we will give you instructions 
 
 We will also explain about each thing what can it do and how it is working, so read all the pages carefully. 
 
-We also recommend you to read the ReadMe.md files of each repository that we will navigate you.
+We also recommend you to read the ReadMe.md files of each folder that we will navigate you.
 
 ## it's too long! can you summarize it? 
 Well, if you just want to see what our webstie and app can do without running it yourself, we made 2 videos one for the android app and one for the webstie 
