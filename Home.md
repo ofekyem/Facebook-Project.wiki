@@ -1,6 +1,6 @@
-# Welcome to our Advanced Programming course project in BIU 
+# Welcome to our Advanced Programming course project At BIU 
 
-We did this course in our second year of the C.S degree in BIU, and this project was built throughout the whole course. 
+We did this course in our second year of the C.S degree At Bar-Ilan University, and this project was built throughout the whole course. 
 
 The main idea of this project was to create a facebook android app and website, and in addition it also works with a node js server, a tcp server and a bloom filter.
 
