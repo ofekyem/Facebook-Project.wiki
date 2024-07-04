@@ -1,4 +1,4 @@
-# Run the Node js server.
+# Run the Node js server
 
 ## About the Node js server
 
