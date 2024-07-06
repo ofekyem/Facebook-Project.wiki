@@ -43,9 +43,9 @@ in this case just do this command:
 
 ## Some remarks 
 
-We suggest you to also read the readMe file in the repository! 
+We suggest you to also read the ReadMe file of this folder (Bloom-Filter and TCP-Server) that is in the repository! 
 
-when you run this server don't close it! you will need this running for the next part! 
+When you run this server, don't close it! you will need this running for the next part! 
 
 ## Now 
 
