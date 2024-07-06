@@ -16,11 +16,9 @@ We again suggest you to also read the ReadMe.md file of this folder ("Facebook W
 
 ## Run the Website
 
-You can start with donwload a zip of the folder "Facebook Website" and extract it.
+You can start with open the the folder "Facebook Website" in Vs-Code.
 
-Now, open the cloned folder in vs-code 
-
-When you already in the folder, you need to run this command;
+When you already in the folder, you need to run this command in the terminal of Vs-Code;
 
 npm install
 
