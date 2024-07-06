@@ -9,9 +9,11 @@ if some user will try to publish a facebook Post with one of these urls, he will
 *The TCP server* is a server that was developed in C++ and its purpose is to manage the bloom filter and help it comunnicate with the Node js server that controls the facebook app and the facebook website. this server will help us know if some user entered an invalid url in his post. It was developed in phase 4 of the project.
 
 ## Before running:
-You need to make sure you have Vs-Code software which will help you to run this code,
+You need to make sure you already clone the repository as it said in the Home page of the Wiki, 
 
-You also need to make sure you have some tools that are used here to compile c++ program: 
+Also, make sure you already have Vs-Code software which will help you to run this code,
+
+And, You also need to make sure you have some tools that are used here to compile c++ program: 
 
 open the terminal and run these: 
 
@@ -20,8 +22,7 @@ open the terminal and run these:
 * sudo apt-get install libgtest-dev cmake 
 
 ## Compile and run the bloom filter and the tcp server
-- first, download this folder (Bloom-Filter and TCP-Server) from repository in zip format and extract it.
-- open the terminal in that folder (or in terminal in Vs-Code with this folder opened).
+- first, open the folder "Bloom-Filter and TCP-Server" from this cloned repository in your terminal (Or in The terminal of Vs-Code with this folder opened).
 - run the following commands:
 - cd src
 - make
@@ -30,15 +31,15 @@ open the terminal and run these:
 
 ### Use the Docker to run 
 There is also an option to run it with Docker: 
-- enter the terminal in the folder of this repo (or in vscode terminal).
-- run the following commands:
+- Enter the terminal in the folder "Bloom-Filter and TCP-Server" that is on this repo (or in Vs-Code terminal).
+- Run the following commands:
 - sudo docker build -t ex4 .
 - sudo docker run -it -p 5555:5555 ex4
-- now the server and the bloom filter are running!
-- there maybe a case when you try to run the server in second time and you will get an error from the run command,
+- Now the server and the bloom filter are running!
+- There maybe a case when you try to run the server in second time and you will get an error from the run command,
 in this case just do this command:
 - sudo systemctl restart docker
-- and then try to run again and it will work!.
+- And then try to run again and it will work!.
 
 ## Some remarks 
 
