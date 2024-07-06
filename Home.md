@@ -24,11 +24,11 @@ and those videos show what each app can do. We recommend you to watch those vide
 
 *The Facebook Android App*: https://www.youtube.com/watch?v=onclwdYc8EU 
 
-## And That's it, Enjoy!
-Written & Developed by: 
+## And that's it, Enjoy! 
+Written and Developed by:  
 
-Ofek Yemini
+[Ofek Yemini](https://github.com/ofekyem) 
 
-Eliya Rabia 
+[Eliya Rabia](https://github.com/EliyaRabia) 
 
-Or Shmuel 
+[Or Shmuel](https://github.com/orshmuel9)
