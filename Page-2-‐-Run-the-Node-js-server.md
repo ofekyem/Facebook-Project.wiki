@@ -69,11 +69,11 @@ Right now your server is running and you can use it for React and Android apps.
 
 Make sure you don't close the terminal of the running node js!!, because it will close the server!
 
-(also remeber to not close the running of the tcp server from the last page)
+(Also remember to not close the running of the tcp server from the last page)
 
 # Now 
-So you alreay run tcp and node js, now you can choose which app you want to run:
+So you already run tcp and node js, now you can choose which app you want to run:
 
-Go to Page 3 for the facebook website. 
+Go to Page 3 for the Facebook Website. 
 
-Go to Page 4 for the android app.
+Go to Page 4 for the Facebook Android App.
