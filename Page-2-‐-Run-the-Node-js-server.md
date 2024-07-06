@@ -18,9 +18,7 @@ We again suggest you to also read the ReadMe.md file of this repository in addit
 ## Before running 
 so, now that your TCP server is running from page 1 and you have MongoDbCompass, 
 
-Lets download the zip file of the folder "Node js Server" and extract it.  
-
-now open the folder in Vs-Code
+Lets open the folder "Node js Server" that is in the repository on Vs-Code software.  
 
 If you want to decide what will be the size , hash functions and urls of the bloom filter, do this: 
 
@@ -48,7 +46,7 @@ you can also see there in the env file the section "PORT_BLOOM=5555" this is the
 
 ## Run The Server
 
-After you did the last section, you already cloned the repo and connected to the tcp. 
+After you did the last section, you already set things to connect to the tcp. 
 
 Now you will also need to set up MongoDBCompass to work with this server, 
 Open MongoDBCompass and start by clicking connect when you have this url in the box: 
@@ -59,7 +57,7 @@ After that, add a database named "DB" and add for it 3 collections: "users", "po
 
 ![2](https://github.com/ofekyem/Facebook-Project/assets/118690276/ee7afd8e-7e94-482f-8a62-088547f2d945)
 
-After you have done that, go into the cloned folder and run in terminal the command: 
+After you have done that, go into the folder "Node js Server" and run in your terminal (Or in Vs-Code terminal) the command: 
 
 npm install 
 
