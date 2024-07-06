@@ -13,7 +13,7 @@ In part4 of the project we were requested to connect our server into the TCP ser
 This server also contains an env file that is in charge of the size of the bloom filter, the number of hash functions that are working on it, the invalid urls that will enter to it.
 so overall, in order to make sure everything works well together you must also run the TCP server, so make sure you already read page 1 first!!! 
 
-We again suggest you to also read the ReadMe.md file of this repository in addition to this page. 
+We suggest you to also read the ReadMe file of the folder "Node js Server" that is in this repository. 
 
 ## Before running 
 so, now that your TCP server is running from page 1 and you have MongoDbCompass, 
