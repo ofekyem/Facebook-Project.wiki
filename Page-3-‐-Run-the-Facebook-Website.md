@@ -135,4 +135,5 @@ You can also delete your user by clicking the "delete user" button, if you press
 
 # Now 
 Enjoy this website! 
+
 You can run the android app too if you like to, go to page 4!
