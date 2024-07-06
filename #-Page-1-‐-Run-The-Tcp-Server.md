@@ -6,7 +6,7 @@ In this page you will run our TCP server that also is running the Bloom Filter.
 *The Bloom Filter* is some kind of array that holds URl adresses. those url adresses that is this bloom filter are considered "Invalid Urls" because,
 if some user will try to publish a facebook Post with one of these urls, he will get rejected. the bloom filter code was developed in cpp and its working with hash functions that are in charge of the insertion of urls. the urls that will enter the bloom filter are written in the env file of the node js server which you will read more about in the next page. We developed this bloom filter during the first phase of the project, and it got updated in phase 4. In the first part the bloom filter worked diffrently with the terminal and with the user input argument and now its working with the TCP server. 
 
-*The TCP server* is a server that was developed in C++ and its purpose is to manage the bloom filter and help it comunnicate with the Node js server that controls the facebook app and the facebook website. this server will help us know if some user entered an invalid url in his post. it was developed in step 4 of the project (part4 branch).
+*The TCP server* is a server that was developed in C++ and its purpose is to manage the bloom filter and help it comunnicate with the Node js server that controls the facebook app and the facebook website. this server will help us know if some user entered an invalid url in his post. It was developed in phase 4 of the project.
 
 ## Before running:
 You need to make sure you have Vs-Code software which will help you to run this code,
