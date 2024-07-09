@@ -124,10 +124,10 @@ If you changed your mind and don't want to edit the user details, press on the c
 ### In case of problem
 
 Problems don't suppose to happen and everything should work fine, but in case there is something, we are prepared for it :)
-click on the menu in the left top corner of android studio -> build -> clean project.
+Click on the menu in the left top corner of android studio -> build -> clean project.
 then click again on the menu -> build -> rebuild project.
 
-# Now 
+# What's Next?  
 Enjoy this App! 
 
 You can run the website too if you like to, go to page 3!
