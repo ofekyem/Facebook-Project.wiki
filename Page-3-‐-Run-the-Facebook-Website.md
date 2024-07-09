@@ -133,7 +133,7 @@ When your details are ready you can click on submit and you will go back to the 
 If you changed your mind and don't want to edit the user details, press on the cancel button and you will back to the feed page without any change.
 You can also delete your user by clicking the "delete user" button, if you pressed it you will be navigated back to the login page and your user will be deleted from the server.
 
-# Now 
+# What's Next? 
 Enjoy this website! 
 
-You can run the android app too if you like to, go to page 4!
+You can run the Android app too if you like to, go to page 4!
