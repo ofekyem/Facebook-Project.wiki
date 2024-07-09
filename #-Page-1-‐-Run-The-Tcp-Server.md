@@ -47,7 +47,7 @@ We suggest you to also read the ReadMe file of this folder (Bloom-Filter and TCP
 
 When you run this server, don't close it! you will need this running for the next part! 
 
-## Now 
+## What's Next? 
 
 So now that your Tcp server is running you can continue to the next page
 
