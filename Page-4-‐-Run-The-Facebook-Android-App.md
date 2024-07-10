@@ -81,9 +81,11 @@ If you want to edit your post this is the right place, this page looks exactly l
 
 ## What can you do in the Comments Page?
 
-If you here, you must have clicked on the comments of some post. If there are already comments for this post in the server you will see them in a list. Every comment contains the name of the uploader, his profile picture and the content text of the comment. If there are no comments you won't see anything there. You can add a comment yourself by clicking on the text box where there is written "Enter your comment", please write what you want just don't leave it blank. Then, you can click on the "Add comment" button to add it when you finish. After that, you will see your comment in the list. One more thing about those comments: 
-*If you are *the writer of the posts where these comments are in*, you also can see a Three-dots icon in every comment and it will let you delete any comment you like (even if its not yours) but you are not allowed to edit comment that is not yours!
-*If you are *the writer of the comment* you can delete and edit the comment. When you choose the edit comment option you will see a text box that will let you change what you have written and when you are ready click on "Save" or cancel if you changed your mind about the editing. 
+If you here, you must have clicked on the comments of some post. If there are already comments for this post in the server you will see them in a list. Every comment contains the name of the uploader, his profile picture and the content text of the comment. If there are no comments you won't see anything there. You can add a comment yourself by clicking on the text box where there is written "Enter your comment", please write what you want just don't leave it blank. Then, you can click on the "Add comment" button to add it when you finish. After that, you will see your comment in the list. 
+
+One more thing about those comments: 
+* If you are *the writer of the posts where these comments are in*, you also can see a Three-dots icon in every comment and it will let you delete any comment you like (even if its not yours) but you are not allowed to edit comment that is not yours!
+* If you are *the writer of the comment* you can delete and edit the comment. When you choose the edit comment option you will see a text box that will let you change what you have written and when you are ready click on "Save" or cancel if you changed your mind about the editing. 
 
 If you want to go back to the Feed page press the "Go back" button.
 
