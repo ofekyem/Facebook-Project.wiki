@@ -37,11 +37,11 @@ And now, you are ready to start by pressing play on Android Studio! the first pa
 
 https://www.youtube.com/watch?v=onclwdYc8EU
 
-## first of all you need to register a user
+## First of all, you need to register a user
 
 New users can create an account by navigating to the Sign Up page by clicking "Sign Up for Facebook. They will need to provide a username, password (your password must contains at least 8 characters capital letter and a sign ), display name (the name that you and your friends will see in posts, comments and your profile page) , and a profile picture. u must fill all the inputs to create a user. after you are ready press Sign-Up. When you are chosing a profile picture make sure you pick from the gallery a photo in PNG or JPEG format and in size up to 2mb, you can also choose to open the camera.
 
-## now you can login to your account!
+## Now, you can login to your account!
 
 Please enter the username and password of the account you have created and press Log-in and next page you will see is the feed page:
 
