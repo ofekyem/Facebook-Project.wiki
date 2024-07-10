@@ -32,11 +32,11 @@ And the website will open and the first page you will see is the login page.
 
 https://www.youtube.com/watch?v=7xheojkxw5M
 
-## first of all you need to register a user
+## First of all, you need to register a user
 
 New users can create an account by navigating to the Sign Up page by clicking "Sign Up". They will need to provide a username, password (your password must contains at least 8 characters capital letter and a sign ), display name (the name that you and your friends will see in posts, comments and your profile page) , and a profile picture. When you are chosing a picture from the computer files make sure you pick a photo in PNG or JPEG format and in size up to 2mb. You must fill all the inputs to create a user. if you want to see what is the password that you have written put your mouse on the eye icon. After you are ready press Sign-Up.
 
-## now you can login to your account!
+## Now, you can login to your account!
 
 Please enter the username and password of the account you have created and press Sign-in and next page you will see is the feed page:
 
