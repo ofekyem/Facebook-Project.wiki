@@ -127,7 +127,7 @@ When you are choosing a picture from the gallery make sure you pick a photo in P
 When your details are ready, you can click on the Submit button and you will navigate back into the Feed page with the changes you've just did! 
 If you changed your mind and don't want to edit the user details, press on the Cancel button and you will navigate back into the Feed page without any change.
 
-### In case of problem
+## In case of problem
 
 Problems don't suppose to happen and everything should work fine, but in case there is something, we are prepared for it :)
 Click on the menu in the left top corner of android studio -> build -> clean project.
