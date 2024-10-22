@@ -27,7 +27,9 @@ and those videos show what each app can do. We recommend you to watch those vide
 
 First, you must have the entire code of this repository on your machine. You can do this by downloading a zip file of the repository and extracting it, or by cloning the repository using the following command in your terminal: 
 
+```
 git clone https://github.com/ofekyem/Facebook-Project.git 
+``` 
 
 After doing this, you will have all the necessary files and will be ready to start!
 
