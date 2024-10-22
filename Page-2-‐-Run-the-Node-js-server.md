@@ -58,13 +58,13 @@ After that, add a database named "DB" and add for it 3 collections: "users", "po
 ![2](https://github.com/ofekyem/Facebook-Project/assets/118690276/ee7afd8e-7e94-482f-8a62-088547f2d945)
 
 After you have done that, go into the folder "Node js Server" and run in your terminal (Or in Vs-Code terminal) the command: 
-
+```
 npm install 
-
-And after it finished, you can run the server with the command:
-
+```
+And after it finished, you can run the server with the command: 
+```
 node app.js 
-
+```
 Right now your server is running and you can use it for React and Android apps.
 
 Make sure you don't close the terminal of the running node js!!, because it will close the server!
