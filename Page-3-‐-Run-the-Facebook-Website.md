@@ -18,14 +18,14 @@ We again suggest you to also read the ReadMe.md file of this folder ("Facebook W
 
 You can start with open the the folder "Facebook Website" in Vs-Code.
 
-When you already in the folder, you need to run this command in the terminal of Vs-Code;
-
+When you already in the folder, you need to run this command in the terminal of Vs-Code; 
+```
 npm install
-
+```
 When its finished, run this command: 
-
+```
 npm start
-
+```
 And the website will open and the first page you will see is the login page.
 
 ## Here's again a video that shows what our website can do
