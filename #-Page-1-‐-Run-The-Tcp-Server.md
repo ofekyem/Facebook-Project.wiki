@@ -16,29 +16,35 @@ Also, make sure you already have Vs-Code software which will help you to run thi
 And, You also need to make sure you have some tools that are used here to compile c++ program: 
 
 open the terminal and run these: 
-
-* sudo apt-get update
-* sudo apt-get install -y g++
-* sudo apt-get install libgtest-dev cmake 
-
+```
+sudo apt-get update
+sudo apt-get install -y g++
+sudo apt-get install libgtest-dev cmake 
+```
 ## Compile and run the bloom filter and the tcp server
 - first, open the folder "Bloom-Filter and TCP-Server" from this cloned repository in your terminal (Or in The terminal of Vs-Code with this folder opened).
 - run the following commands:
-- cd src
-- make
-- ./ex4
+```
+cd src
+make
+./ex4
+```
 - now the server and the bloom filter are running!
 
 ### Use the Docker to run 
 There is also an option to run it with Docker: 
 - Enter the terminal in the folder "Bloom-Filter and TCP-Server" that is on this repo (or in Vs-Code terminal).
 - Run the following commands:
-- sudo docker build -t ex4 .
-- sudo docker run -it -p 5555:5555 ex4
+```
+sudo docker build -t ex4 .
+sudo docker run -it -p 5555:5555 ex4
+```
 - Now the server and the bloom filter are running!
 - There maybe a case when you try to run the server in second time and you will get an error from the run command,
 in this case just do this command:
-- sudo systemctl restart docker
+```
+sudo systemctl restart docker
+```
 - And then try to run again and it will work!.
 
 ## Some remarks 
