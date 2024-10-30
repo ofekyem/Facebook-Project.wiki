@@ -27,7 +27,7 @@ Android phone you need to make sure that your computer is connected to the same 
 
 Facebook Android-App\app\src\main\java\com\example\androidfacebook\login.java. 
 
-you need to change this ip to your Wi-Fi ip in this bolded line: 
+You need to change this ip to your Wi-Fi ip in this bolded line: 
 
 ![1](https://github.com/ofekyem/Facebook-Project/assets/118690276/89918b4b-51cc-41f8-beda-b5c8d9f691f3)
 
