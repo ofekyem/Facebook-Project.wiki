@@ -10,7 +10,7 @@ In part 3 we connected it into the node js server
 
 And In part 4 we connected it into the TCP server and bloom filter.
 
-we will explain more about the website after the running. 
+We will explain more about the website after the running. 
 
 We again suggest you to also read the ReadMe.md file of this folder ("Facebook Website" folder) in addition to this page. 
 
@@ -60,7 +60,7 @@ In the left side of the website you can see two sections
     
   1. The top section contains some buttons that are simillar to the real facebook website, you can click on the button "your profile" to navigates into your profile.
     
-  2. the bottom section contains your user "friends list" if your user have some friend, you can see the list of them, each one of them will include his name and profile pic. By clicking on their profile picture, you can navigate into their profile page.
+  2. The bottom section contains your user "friends list" if your user have some friend, you can see the list of them, each one of them will include his name and profile pic. By clicking on their profile picture, you can navigate into their profile page.
 
 ## The Right side of the website 
 
