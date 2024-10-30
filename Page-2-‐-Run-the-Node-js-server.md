@@ -16,7 +16,7 @@ so overall, in order to make sure everything works well together you must also r
 We suggest you to also read the ReadMe file of the folder "Node js Server" that is in this repository. 
 
 ## Before running 
-so, now that your TCP server is running from page 1 and you have MongoDbCompass, 
+So, now that your TCP server is running from page 1 and you have MongoDbCompass, 
 
 Lets open the folder "Node js Server" that is in the repository on Vs-Code software.  
 
@@ -26,22 +26,22 @@ If you want to decide what will be the size , hash functions and urls of the blo
 
 ![ENV](https://github.com/ofekyem/Facebook-Project/assets/118690276/9aef63c7-2962-4374-85e4-26a43d8c6cc9)
 
-you have some urls that will be inserted into the bloom filter (in CONNECTION_URL), and you also have its size and number of hash functions that are working on the insertion(in INITIALIZATION). 
+You have some urls that will be inserted into the bloom filter (in CONNECTION_URL), and you also have its size and number of hash functions that are working on the insertion(in INITIALIZATION). 
 
 If you want to add some urls change the env file in CONNECTION_URL,Each URL need to be by our regax that means: this regular expression will match any string that starts with "http" or "https", followed by "://", followed by one or more non-whitespace characters. (look at those 6 examples that you already have there. also notice that each url is seperated by ',').  
 
-You also need to make the tcp server work on your computer you need to put the ip of your computer that the tcp server is running on,
+You also need to make the tcp server work on your computer you need to put the ip of your computer that the TCP server is running on,
 (if you use a vmware virtual machine, you need to take its ip).
 
-you need to change the address to your address in the ENV.local( where it is bolded in the pic up there).
+You need to change the address to your address in the ENV.local( where it is bolded in the pic up there).
 
-after you have done that make sure your tcp server is already running and continue. 
+After you have done that, make sure your TCP server is already running and continue. 
 
-also u can find your ip in linux running the command ifconfig
+Also, you can find your ip in linux running the command ifconfig
 
 ![ipconfig](https://github.com/ofekyem/Facebook-Project/assets/118690276/500636ec-b0a5-4be4-9cd8-62c9b86072c9)
 
-you can also see there in the env file the section "PORT_BLOOM=5555" this is the Tcp server port.
+You can also see there in the env file the section "PORT_BLOOM=5555" this is the Tcp server port.
 
 
 ## Run The Server
@@ -72,7 +72,7 @@ Make sure you don't close the terminal of the running node js!!, because it will
 (Also remember to not close the running of the tcp server from the last page)
 
 # What's Next?  
-So you already run tcp and node js, now you can choose which app you want to run:
+So you already run TCP and Node js, now you can choose which app you want to run:
 
 Go to Page 3 for the Facebook Website. 
 
