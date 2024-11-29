@@ -28,9 +28,7 @@ npm start
 ```
 And the website will open and the first page you will see is the login page.
 
-## Here's again a video that shows what our website can do
-
-https://www.youtube.com/watch?v=7xheojkxw5M
+## [Here's again a video that shows what our app can do](https://www.youtube.com/watch?v=7xheojkxw5M)
 
 ## First of all, you need to register a user
 
