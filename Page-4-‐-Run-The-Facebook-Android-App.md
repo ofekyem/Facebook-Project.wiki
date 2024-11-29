@@ -2,14 +2,14 @@
 
 ## About the Android App 
 
-The Android app was developed in Android Studio software and it is connected to a Node Js server and a TCP server so make sure you already run those servers, 
-before you open this app because it won't work without it! (and also make sure you have Android Studio installed on your machine) if you already done it continue... 
+The Android app was developed in Android Studio software and it is connected to a Node JS server and a TCP server so make sure you already run those servers, 
+before you open this app because it won't work without it! (and also make sure you have Android Studio installed on your machine) if you already have done it, continue... 
 
-This app code was developed with Java and CSV. In part 2 of the project we did the front side of the app (we designed it and made some temporary functionality),
+This app code was developed with Java and XML. In part 2 of the project we did the front side of the app (we designed it and made some temporary functionality),
 
-In part 3 we connected it into the node js server
+In part 3 we connected it into the Node JS server
 
-And, In part 4 we connected it into the tcp server and the bloom filter. 
+And, In part 4 we connected it into the TCP server and the bloom filter. 
 
 We will explain more about the App after the running. 
 
@@ -21,13 +21,13 @@ You can start with opening the Android Studio software,
 
 Now, go to the software menu choose "open" and pick the folder "Facebook Android-App" that is in this repository.
 
-*Now, pay attention* that the server ip that the code is using right now is 10.0.2.2 that is working with the android studio emulators, 
+*Now, pay attention* that the server IP that the code is using right now is 10.0.2.2 that is working with the android studio emulators, 
 if you are interested in running this app on your own
 Android phone you need to make sure that your computer is connected to the same Wi-Fi as your phone and you need to put the Wi-Fi ip (ipv4) right here in the login file that is located in 
 
 Facebook Android-App\app\src\main\java\com\example\androidfacebook\login.java. 
 
-You need to change this ip to your Wi-Fi ip in this bolded line: 
+You need to change this IP to your Wi-Fi IP in this bolded line: 
 
 ![1](https://github.com/ofekyem/Facebook-Project/assets/118690276/89918b4b-51cc-41f8-beda-b5c8d9f691f3)
 
@@ -67,17 +67,17 @@ You can also click on the Profile Picture of one of the posts writers to navigat
 
 ## What can you do in the Add Post page? 
 
-If you want to add a post to the posts list in the server this is the right place. First of all, you can see in the text box that your name is in it and it will asks you to write what do you want to share, You can write there the text of your post that you want to upload, also you can add a picture by clicking on the img icon ("picture or video", also click on the icon itself not the text!) you will have the option to upload an img from gallery or by opening your camera. When you are choosing a picture from the gallery make sure you pick a photo in PNG or JPEG format and in size up to 2mb.
+If you want to add a post to the posts list in the server this is the right place. First of all, you can see in the text box that your name is in it and it will asks you to write what do you want to share, You can write there the text of your post that you want to upload, also you can add a picture by clicking on the Img icon ("picture or video", also click on the icon itself not the text!) you will have the option to upload an img from gallery or by opening your camera. When you are choosing a picture from the gallery make sure you pick a photo in PNG or JPEG format and in size up to 2mb.
 After you chose your pic, you will see a preview for it and an optional button for delete this pic if you regret. Now, when your post is ready you can click on the "Post" button at the top left and you will navigate back into the feed page and you will see your post in the posts list!
 You also have a "Go back" button if you change your mind and don't want to add a new post. 
 
-*Notice* that if you want to post some url in your text the url must be valid, meaning that it must not be inside the Bloom-filter. the invalid links are in the env file of the Node js server, you can look there and see which url is invalid. If you will try to upload a post with invalid urls your post will not be uploaded!
+*Notice* that if you want to post some URL in your text the URL must be valid, meaning that it must not be inside the Bloom-filter. These invalid links are in the env file of the Node JS server, you can look there and see which URL is invalid. If you will try to upload a post with invalid URLs your post will not be uploaded!
 
 ## What can you do in the Edit Post page? 
 
 If you want to edit your post this is the right place, this page looks exactly like the add post page and have the same features, but you can notice that when you enter there, the old text and the pic(if there was any pic) are already shown and you can edit them, you can also add/delete pic from the post. When you are ready click "Post" and you will navigate back to feed page and you can see that your post has been updated. You also have a Go back button if you change your mind about the editing.  
 
-*Notice* that if you want to edit a post and add some urls in your text the url must be valid, meaning that it must not be inside the Bloom filter. The invalid links are in the env file of the Node js server folder, you can look there and see which url is invalid. If you will try to edit a post and put in it invalid urls your post will not be edited!
+*Notice* that if you want to edit a post and add some URLs in your text the URL must be valid, meaning that it must not be inside the Bloom filter. The invalid links are in the env file of the Node JS server folder, you can look there and see which URL is invalid. If you will try to edit a post and put in it invalid URLs your post will not be edited!
 
 ## What can you do in the Comments Page?
 
