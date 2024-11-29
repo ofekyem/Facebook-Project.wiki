@@ -33,9 +33,7 @@ You need to change this IP to your Wi-Fi IP in this bolded line:
 
 And now, you are ready to start by pressing play on Android Studio! the first page you will see is the login page.
 
-## Here's again a video that shows what our app can do
-
-https://www.youtube.com/watch?v=onclwdYc8EU
+[Here's again a video that shows what our app can do](https://www.youtube.com/watch?v=onclwdYc8EU)
 
 ## First of all, you need to register a user
 
