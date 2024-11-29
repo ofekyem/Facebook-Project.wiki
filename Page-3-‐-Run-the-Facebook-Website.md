@@ -1,14 +1,14 @@
 # Run the Facebook Website
 
 ## About the Website 
-The webstie app was developed in vs code software and it is connected to a Node Js server and TCP server so make sure you already run those servers
-before you open this app because it won't work without it!(read pages 1 and 2) if you already done it continue... 
+The Website app was developed in Vs Code software and it is connected to a Node JS server and TCP server so make sure you already run those servers
+before you open this app because it won't work without it! (Read pages 1 and 2). if you already have done it, continue... 
 
-This website was developed in React and we used HTML CSS and javaScript to make it. In part 2 of the project we did the front side of the website (we designed it and made some temporary functionality),
+This website was developed in React and we used HTML CSS and JavaScript as main programming languages. In part 2 of the project we did the front side of the website (we designed it and made some temporary functionality),
 
-In part 3 we connected it into the node js server
+In part 3 we connected it into the Node JS server
 
-And In part 4 we connected it into the TCP server and bloom filter.
+And In part 4 we connected it into the TCP server and Bloom filter.
 
 We will explain more about the website after the running. 
 
@@ -34,7 +34,7 @@ https://www.youtube.com/watch?v=7xheojkxw5M
 
 ## First of all, you need to register a user
 
-New users can create an account by navigating to the Sign Up page by clicking "Sign Up". They will need to provide a username, password (your password must contains at least 8 characters capital letter and a sign ), display name (the name that you and your friends will see in posts, comments and your profile page) , and a profile picture. When you are chosing a picture from the computer files make sure you pick a photo in PNG or JPEG format and in size up to 2mb. You must fill all the inputs to create a user. if you want to see what is the password that you have written put your mouse on the eye icon. After you are ready press Sign-Up.
+New users can create an account by navigating to the Sign Up page by clicking "Sign Up". They will need to provide a username, password (your password must contains at least 8 characters capital letter and a sign ), display name (the name that you and your friends will see in posts, comments and your profile page) , and a profile picture. When you are choosing a picture from the computer files make sure you pick a photo in PNG or JPEG format and in size up to 2mb. You must fill all the inputs to create a user. if you want to see what is the password that you have written put your mouse on the eye icon. After you are ready press Sign-Up.
 
 ## Now, you can login to your account!
 
@@ -44,9 +44,9 @@ Please enter the username and password of the account you have created and press
 
 In the top of the feed and the other pages you will see there is a navigation bar that can help you to navigate from page to another: 
 
-* If you press the facebook-Icon on the left, you will move into the feed page.
+* If you press the Facebook-Icon on the left, you will move into the feed page.
 * If you press the Home-Icon on the middle, you will also move into the feed page.
-* In the right side of the navigaition bar you can see the name you have chosen and your profile picture, by clicking on this you will navigate into your profile page.
+* In the right side of the navigation bar you can see the name you have chosen and your profile picture, by clicking on this you will navigate into your profile page.
 * If you press the Bell-Icon you should see a list of notifications about friend requests, for each notification you will see the name and the profile pic of the user that sends you the friend request and you can choose to approve his request or decline it, if you are choosing to approve him with approve icon, this friend will add into your friends list. if you decline him with decline icon, you will not be his friend. either way, after you click the approve or decline icon, the notification will be deleted from the list. If there is no notification, you won't see there anything. 
 You can notice that if you have some notifications you will see a red circle with the number of notifications beside the bell icon.
 * If you press the Menu-Icon you will have 3 options:
@@ -58,7 +58,7 @@ You can notice that if you have some notifications you will see a red circle wit
 
 In the left side of the website you can see two sections
     
-  1. The top section contains some buttons that are simillar to the real facebook website, you can click on the button "your profile" to navigates into your profile.
+  1. The top section contains some buttons that are similar to the real Facebook website, you can click on the button "your profile" to navigates into your profile.
     
   2. The bottom section contains your user "friends list" if your user have some friend, you can see the list of them, each one of them will include his name and profile pic. By clicking on their profile picture, you can navigate into their profile page.
 
@@ -66,9 +66,9 @@ In the left side of the website you can see two sections
 
 In the right side of the website you can also see two sections: 
     
-  1. The top section contains some current events. currently, you can see that there are programming advanced lessons sceduled.
+  1. The top section contains some current events. currently, you can see that there are programming advanced lessons scheduled.
     
-  2. The bottom section contains 2 nice ads like the real facebook website. 
+  2. The bottom section contains 2 nice ads like the real Facebook website. 
 
 ## What can you do in the Feed page?
 
@@ -76,9 +76,9 @@ When you log in into the website you will see in the center your Feed page. the 
 
 ### Add a Post 
 
-Here you can add a post to the server posts list, first of all you can see your name and your profile pic in the left circle. Also, in the text box you can see that your name is in it and it will asks you to write what do you think. You can write there the text of the post you want to upload, also you can add a picture by clicking on the "Photo/Video" button. You will have the option to upload a file from your computer, When you are chosing a picture from the computer files make sure you pick a photo in PNG or JPEG format and in size up to 2mb. After you choose your pic you will see a preview of it and a button for option to delete this pic if you regret. Now when your post is ready you can click on the "post" button you will see your post in the posts list under this section!, now the text box will initialized and you can add another post if you want. 
+Here you can add a post to the server posts list, first of all you can see your name and your profile pic in the left circle. Also, in the text box you can see that your name is in it and it will asks you to write what do you think. You can write there the text of the post you want to upload, also you can add a picture by clicking on the "Photo/Video" button. You will have the option to upload a file from your computer, When you are choosing a picture from the computer files make sure you pick a photo in PNG or JPEG format and in size up to 2mb. After you choose your pic you will see a preview of it and a button for option to delete this pic if you regret. Now when your post is ready you can click on the "post" button you will see your post in the posts list under this section!, now the text box will initialized and you can add another post if you want. 
 
-*Notice* that if you want to post some url in your text the url must be valid, meaning that it must not be inside the bloom filter. The invalid links are in the env file of the Node js server, you can look there and see which url is invalid. if you will try to upload a post with invalid urls your post will not be uploaded!
+*Notice* that if you want to post some URL in your text the URL must be valid, meaning that it must not be inside the bloom filter. The invalid links are in the env file of the Node JS server, you can look there and see which URL is invalid. If you will try to upload a post with invalid URLs your post will not be uploaded!
 
 ### Post List 
 
@@ -89,7 +89,7 @@ If the post is written by your user you will also see a Three-Dots icon that can
 * If you already had a picture in your post you will have the option of "delete picture" that will deletes your picture from your post.
 * If you don't have a picture in your post you will have the option of "add picture" where you can add a picture for your post from your computer files. After you chose your photo, the updated post will be shown with the new picture.
 
-*Notice* that if you want to edit a post and add some urls in your text the url must be valid, meaning that it must not be inside the bloom filter. the invalid links are in the env file of the node js server repo you can look there and see which url is invalid. if you will try to edit a post and put in it invalid urls your post will not be edited!
+*Notice* that if you want to edit a post and add some URLs in your text the URL must be valid, meaning that it must not be inside the bloom filter. the invalid links are in the env file of the Node JS server repo you can look there and see which URL is invalid. If you will try to edit a post and put in it invalid URLs your post will not be edited!
 
 You can also notice that the post contains in the bottom of it a like counter that indicates how many likes the post have and a comments counter that indicates how many comments there are. 
 You can also click on the Like icon button to do/undo like for the post, you can see it will add/decrease from the counter.
