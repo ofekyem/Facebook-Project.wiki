@@ -15,7 +15,7 @@ We will also explain the functionality and workings of each part, so please read
 
 We also recommend reading the ReadMe.md files in each folder that we will guide you through.
 
-## It's too long! can you summarize it? 
+## It's too long! Can you summarize it? 
 Well, if you just want to see what our Webstie and App can do without running it yourself, we made 2 videos one for the Android app and one for the Webstie 
 and those videos show what each app can do. We recommend you to watch those videos first.
 
