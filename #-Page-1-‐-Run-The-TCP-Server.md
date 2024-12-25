@@ -9,9 +9,9 @@ if some user will try to publish a Facebook Post with one of these URLs, he will
 *The TCP server* is a server that was developed in C++ and its purpose is to manage the bloom filter and help it communicate with the Node JS server that controls the Facebook app and the Facebook website. This server will help us know if some user entered an invalid URL in his post. It was developed in the fourth phase of the project.
 
 ## Before running:
-You need to make sure you already clone the repository as it said in the Home page of the Wiki, 
+You need to make sure you already clone the repository as it said in the Home page of the Wiki. 
 
-Also, make sure you already have Vs-Code software which will help you to run this code,
+Also, make sure you already have Vs-Code software which will help you to run this code.
 
 And, You also need to make sure you have some tools that are used here to compile C++ program: 
 
